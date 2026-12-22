@@ -1,0 +1,22 @@
+.team {
+    background-color: #f4f4fd;
+}
+.team-title {
+}
+.team-list {
+}
+.team-card {
+    background-color: #fff;
+}
+.team-pic {
+}
+.team-name {
+font-weight: 500;
+font-size: 20px;
+line-height: 1.2;
+text-align: center;
+}
+.team-role {
+text-align: center;
+color: #434455;
+}
